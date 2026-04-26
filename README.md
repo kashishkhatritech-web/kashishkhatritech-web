@@ -24,4 +24,5 @@ I enjoy building interactive projects using **HTML, CSS, and JavaScript** ⚡.
 - Advanced JavaScript concepts
 - Building small interactive web apps
 - Improving UI/UX skills
-- Data Structure & Algorithms with C++
+- Data Structure & Algorithms with python
+  
